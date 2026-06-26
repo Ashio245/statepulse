@@ -1,0 +1,133 @@
+.wrapper {
+  background: var(--surface-1);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-sm);
+}
+
+.th {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  font-size: var(--font-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--surface-2);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: color var(--transition-fast);
+}
+.th:hover {
+  color: var(--text-primary);
+}
+
+.thCheck {
+  padding: var(--space-3) var(--space-2) var(--space-3) var(--space-4);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border-color);
+  width: 32px;
+}
+
+.thContent {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sortIcon {
+  font-size: 10px;
+  color: var(--accent);
+}
+
+.row {
+  transition: background var(--transition-fast);
+}
+.row:hover {
+  background: var(--surface-2);
+}
+.row td {
+  border-bottom: 1px solid var(--border-color-subtle);
+}
+
+.tdCheck {
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+}
+
+.checkbox {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.tdRank {
+  padding: var(--space-3) var(--space-3);
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  text-align: center;
+  width: 40px;
+  font-size: var(--font-xs);
+}
+
+.tdName {
+  padding: var(--space-3) var(--space-4);
+  min-width: 160px;
+}
+
+.stateLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: var(--weight-medium);
+  transition: color var(--transition-fast);
+}
+.stateLink:hover {
+  color: var(--accent);
+}
+
+.abbr {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 20px;
+  background: var(--surface-3);
+  border-radius: var(--radius-sm);
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.tdScore {
+  padding: var(--space-3) var(--space-4);
+  min-width: 140px;
+}
+
+.tdNum {
+  padding: var(--space-3) var(--space-4);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.tdWeather {
+  padding: var(--space-3) var(--space-4);
+  white-space: nowrap;
+}

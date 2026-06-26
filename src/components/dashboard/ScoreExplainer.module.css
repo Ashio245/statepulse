@@ -1,0 +1,110 @@
+.container {
+  background: var(--surface-1);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.title {
+  font-size: var(--font-base);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: var(--font-xs);
+  color: var(--text-muted);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+
+.scores {
+  display: flex;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.scoreBox {
+  background: var(--surface-2);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  text-align: center;
+}
+
+.scoreLabel {
+  display: block;
+  font-size: 10px;
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+.scoreValue {
+  font-size: var(--font-lg);
+  font-weight: var(--weight-bold);
+  color: var(--text-primary);
+}
+
+.penaltyBox {
+  background: var(--color-risk-bg);
+}
+
+.penaltyValue {
+  font-size: var(--font-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-risk);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-xs);
+}
+
+.th {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.row td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-color-subtle);
+}
+
+.tdLabel {
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+}
+
+.tdNum {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.contribution {
+  font-weight: var(--weight-semibold);
+  color: var(--accent);
+}
+
+.tdDir {
+  white-space: nowrap;
+}
+
+.dirUp {
+  color: var(--color-positive);
+  font-size: 10px;
+}
+
+.dirDown {
+  color: var(--color-caution);
+  font-size: 10px;
+}

@@ -1,0 +1,47 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-weight: var(--weight-semibold);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.sm {
+  font-size: 10px;
+  padding: 2px 8px;
+  line-height: 1.4;
+}
+.md {
+  font-size: var(--font-xs);
+  padding: 3px 10px;
+}
+
+.default {
+  background: var(--surface-3);
+  color: var(--text-secondary);
+}
+.positive {
+  background: var(--color-positive-bg);
+  color: var(--color-positive);
+}
+.caution {
+  background: var(--color-caution-bg);
+  color: var(--color-caution);
+}
+.risk {
+  background: var(--color-risk-bg);
+  color: var(--color-risk);
+}
+.severe {
+  background: var(--color-severe-bg);
+  color: var(--color-severe);
+}
+.accent {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+.muted {
+  background: var(--surface-2);
+  color: var(--text-muted);
+}

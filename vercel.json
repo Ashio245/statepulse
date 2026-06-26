@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/refresh/weather",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/refresh/economics",
+      "schedule": "0 6 * * 1"
+    }
+  ]
+}
